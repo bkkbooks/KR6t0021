@@ -1,0 +1,82 @@
+canonical_identifier: bkk:krp/KR6t0021/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0021/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0021_001-T.yaml, hash: 'sha256:1c928e5741b8571b1c5c09e03f9b76a10b4c41e7271cdffd14b3bb4adce29031'}
+  - {seq: 2, filename: KR6t0021_002-T.yaml, hash: 'sha256:d9a177a0a3a7f08668f19fc4078b257c170888f8c29404a29d85bb902b424e05'}
+  - {seq: 3, filename: KR6t0021_003-T.yaml, hash: 'sha256:6d4b65b8f0181bb00bab74142c77e6023fc72cad2880f4846ec321c2584819cb'}
+  - {seq: 4, filename: KR6t0021_004-T.yaml, hash: 'sha256:8a80b73188d0d74d3c7cbe411411d62e87ad4cac91fd74aca185d94acdf6d23b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0021_001-T.markers.yaml, hash: 'sha256:8aae54a4c7bc41d56175b038f9012a8f333db5fef2beec1183564f35653c2d08'}
+  - {seq: 2, role: markers, filename: assets/KR6t0021_002-T.markers.yaml, hash: 'sha256:3174b613c1ccdc5ca0b0c08ad9a87942a2368efb1faf416008573d8f7ff85ed8'}
+  - {seq: 3, role: markers, filename: assets/KR6t0021_003-T.markers.yaml, hash: 'sha256:e75c0a6881f1769a2425f168df33755497ceadc02651ecd761ced7d14b98d541'}
+  - {seq: 4, role: markers, filename: assets/KR6t0021_004-T.markers.yaml, hash: 'sha256:b8e4f9aa777d2880ee08b82c6704831cc026ea7d9bae2b7420d2b4ae87757468'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 212
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8242
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6013
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9049
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6t0021_T_004-0905b20.h.4
+    span:
+    - body
+    - 0
+    - 9049
+  label: 有宗七十五法記卷下
+  type: section
+  level: 2
+metadata:
+  title: 有宗七十五法記
+  identifiers:
+    krp: KR6t0021
+    canon: T
+    vol: '71'
+    'no': '2325'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0021.xml
+  edition:
+    short: T
+hash: sha256:b7274cbde0e5e28541dbdfaa3fa09cef430febc5c243ebc0e34a46b347e8caf4

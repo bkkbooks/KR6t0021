@@ -1,0 +1,87 @@
+canonical_identifier: bkk:krp/KR6t0021/v1
+canonical_location: https://kanripo.org/bkk/KR6t0021/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0021_001.yaml, hash: 'sha256:fc071baad1347ad3f8fa52b5d22ed8965f0c272b85433c23ff2768ef0c14ad3a'}
+  - {seq: 2, filename: KR6t0021_002.yaml, hash: 'sha256:692d2ce6ac66729f6e3eb90f25481b01fca8f8531093205f83fc227d70812a57'}
+  - {seq: 3, filename: KR6t0021_003.yaml, hash: 'sha256:b0424cadf5af0f950be54c02f10e74b6f33254e2e64e769fe16fa1969232dfa1'}
+  - {seq: 4, filename: KR6t0021_004.yaml, hash: 'sha256:d9470d356c255abfad02943e8e9b67215a04ac3f7e8fe1b380185ab3d3df80ab'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0021_001.markers.yaml, hash: 'sha256:40dbfea5524a37b38fa190ae3c55468aa360852ad347ab9256df14bc5adf5d26'}
+  - {seq: 2, role: markers, filename: assets/KR6t0021_002.markers.yaml, hash: 'sha256:7c4ed29b7fd41aa8f0b056c3ff6b3ee08248ecad20f42094534e74c1bb1792d2'}
+  - {seq: 3, role: markers, filename: assets/KR6t0021_003.markers.yaml, hash: 'sha256:5489d82e53d3391817c761034800e69e8214e410938be697da0d37001cea28ff'}
+  - {seq: 4, role: markers, filename: assets/KR6t0021_004.markers.yaml, hash: 'sha256:1c3ed38cb054af0f113b0a1de2dcf3fb6878097053b7a61458aaaacbd52348ea'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 212
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 8242
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 6013
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 9049
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6t0021_T_004-0905b20.h.4
+    span:
+    - body
+    - 0
+    - 9049
+  label: 有宗七十五法記卷下
+  type: section
+  level: 2
+metadata:
+  title: 有宗七十五法記
+  identifiers:
+    krp: KR6t0021
+    canon: T
+    vol: '71'
+    'no': '2325'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0021.xml
+  edition:
+    short: bkk
+hash: sha256:4bf027681bdbd23ea4704a500ddf91f9a0e373845d3b96f15b8427620462199e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T

@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6t0021/t/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 七十五法記序得兔忘蹄者本因蹄得兔也初忘其蹄而得夫兔者未有之聞矣毘曇有門者佛法起本也凡學法者當諳熟彼法門而後遊廣乘之中設不然則夫猶彼欲兔者初忘蹄也前則身論六足後則廣説聰明疏記章藻次起者殆乎碎軸習學人卒得其奧也難粗知所立法數爲之階梯則可也乎向有七十五法名目行于世雖便初習而恨不善詳略亦見爲之作鈔者未讀論疏本文故義或不免麁矣動也紛雜易惑今歳余講倶舍論時時鈔出編次遂成一册付與小子等非敢告諸大方也享保戊申八月十七日尾野山僧宗禎禎山書
+  hash: sha256:486fef40e3e2803ac7f6ff6853b863c78064b34b384493671aa1809a0f92d5a7
+  markers:
+  - {type: 'tls:div-start', offset: 0, content: '', id: KR6t0021_T_001-0895a09.h.1, level: 2, head_text: 七十五法記序}
+  - {type: 'tls:head', offset: 0, content: '', id: KR6t0021_T_001-0895a09.h.1}
+metadata:
+  title: 有宗七十五法記
+  edition:
+    short: t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0021.xml
+hash: sha256:1c928e5741b8571b1c5c09e03f9b76a10b4c41e7271cdffd14b3bb4adce29031
